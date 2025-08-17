@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Personal Finance Tracker App</string>
+
+    <string-array name="transaction_types">
+        <item>income</item>
+        <item>expense</item>
+    </string-array>
+</resources>

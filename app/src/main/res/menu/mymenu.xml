@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/mnAddTransaction"
+        android:title="AddTransaction"/>
+    <item
+        android:id="@+id/mnViewTransaction"
+        android:title="VewTransaction"/>
+    <item
+        android:id="@+id/mnReport"
+        android:title="Report"/>
+    <item
+        android:id="@+id/mnExit"
+        android:title="Exit"/>
+</menu>
